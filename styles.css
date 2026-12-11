@@ -1188,8 +1188,8 @@ img {
 
 .gallery-wall {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
   align-items: start;
 }
 
@@ -1210,6 +1210,9 @@ img {
   object-fit: cover;
   border: 1px solid rgba(26, 23, 21, 0.35);
 }
+
+.art-print img.art-pos-upper { object-position: center 20%; }
+.art-print img.art-pos-left  { object-position: 35% center; }
 
 .pin-dot {
   position: absolute;

@@ -91,8 +91,9 @@ const lightboxClose = document.getElementById('lightbox-close');
 
 document.querySelectorAll('.art-print').forEach((btn) => {
   btn.addEventListener('click', () => {
+    const thumb = btn.querySelector('img');
     lightboxImg.src = btn.dataset.src;
-    lightboxImg.alt = btn.dataset.caption || '';
+    lightboxImg.alt = (thumb && thumb.alt) || btn.dataset.caption || '';
     lightboxCap.textContent = btn.dataset.caption || '';
     lightbox.classList.add('is-open');
     lightbox.setAttribute('aria-hidden', 'false');
