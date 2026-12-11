@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Max Dezan Rossi — Design, Illustration &amp; Code</title>
+  <meta name="description" content="Portfolio of Max Dezan Rossi (skyartsies) — Digital Designer, Illustrator, UX/UI & Systems Analysis student from Brazil." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle tactile paper grain overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Top Studio Index Bar -->
+  <header class="top-bar">
+    <div class="container top-bar-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-stamp">MD</span>
+        <span class="brand-name">Max Dezan Rossi</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-alias">skyartsies</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="#work" data-i18n="nav_work">Work</a>
+        <a href="#sketchbook" data-i18n="nav_sketchbook">Sketchbook</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="top-meta">
+        <span class="clock-chip" title="Local time in Brazil (UTC-3)">
+          <span class="clock-dot" aria-hidden="true"></span>
+          <span id="br-clock">UTC-3</span>
+        </span>
+        <button type="button" id="lang-toggle" class="lang-btn" aria-label="Switch language">PT</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO: Asymmetric Editorial Zine Spread -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="kicker-row">
+            <span class="mono-tag tag-crimson" data-i18n="hero_kicker">PORTFOLIO // 2026</span>
+            <span class="mono-tag tag-outline" data-i18n="hero_loc">BRAZIL · REMOTE WORLDWIDE</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero_h1_a">Art with</span>
+            <em class="ink-underline" data-i18n="hero_h1_b">purpose,</em><br />
+            <span data-i18n="hero_h1_c">design beyond</span>
+            <span class="highlight-mark" data-i18n="hero_h1_d">the screen.</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero_lead">
+            I'm <strong>Max Dezan Rossi</strong> — a digital illustrator, UX/UI designer, and Systems Analysis &amp; Development student. I draw moody characters, rethink clunky interfaces in Figma, and write code so ideas don't stay stuck in mockups.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-ink" data-i18n="hero_cta_work">Browse selected work ↓</a>
+            <a href="https://github.com/MaxDezan" target="_blank" rel="noopener noreferrer" class="btn btn-paper">GitHub ↗</a>
+            <button type="button" class="btn btn-ghost copy-email-trigger" data-email="maxdezanr@gmail.com">
+              <span data-i18n="hero_cta_copy">Copy email</span>
+            </button>
+          </div>
+
+          <div class="hero-footnote mono-small">
+            <span data-i18n="hero_foot_1">Currently: 4th sem. Systems Analysis @ ULBRA</span>
+            <span>·</span>
+            <span data-i18n="hero_foot_2">Open to remote full-time &amp; freelance</span>
+          </div>
+        </div>
+
+        <!-- Right column: Pinned sketchbook polaroid & Lola easter egg -->
+        <div class="hero-collage">
+          <figure class="polaroid-frame">
+            <span class="washi-tape tape-top" aria-hidden="true"></span>
+            <img src="assets/art-avatar.jpg" alt="Hand-drawn autumn seal illustration by Max Dezan Rossi" class="polaroid-img" />
+            <figcaption class="polaroid-cap">
+              <span class="mono-small">FIG. 00 — AUTUMN SEAL</span>
+              <span class="serif-italic">drawn by max (@skyartsies)</span>
+            </figcaption>
+          </figure>
+
+          <div class="sticky-note" aria-label="Quick profile note">
+            <p class="sticky-title" data-i18n="sticky_title">what I make:</p>
+            <ul>
+              <li data-i18n="sticky_1">UX/UI &amp; Figma systems</li>
+              <li data-i18n="sticky_2">2D character &amp; ink art</li>
+              <li data-i18n="sticky_3">Web &amp; Android prototypes</li>
+              <li data-i18n="sticky_4">Game UI &amp; small tools</li>
+            </ul>
+          </div>
+
+          <!-- Playful Lola cockatiel badge (nod to LolaAir) -->
+          <button type="button" class="lola-sticker" id="lola-pet" title="Say hi to Lola (from LolaAir!)" aria-label="Make Lola fly">
+            <img src="assets/lola.png" alt="Lola the cockatiel sticker" />
+            <span class="lola-bubble" id="lola-bubble">chirp!</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HAND-DRAWN RULE DIVIDER -->
+    <div class="container">
+      <div class="ink-divider" aria-hidden="true">
+        <span>INDEX 01 — SELECTED WORK</span>
+      </div>
+    </div>
+
+    <!-- SELECTED WORK -->
+    <section id="work" class="section-work">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-heading" data-i18n="work_heading">Things I designed &amp; built</h2>
+            <p class="section-sub" data-i18n="work_sub">A mix of interface redesigns, artist tools, mobile UI, CRUD web apps, and playful experiments.</p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="tab_all">All (7)</button>
+            <button type="button" class="filter-tab" data-filter="design" role="tab" aria-selected="false" data-i18n="tab_design">UX/UI &amp; Design</button>
+            <button type="button" class="filter-tab" data-filter="code" role="tab" aria-selected="false" data-i18n="tab_code">Apps &amp; Code</button>
+            <button type="button" class="filter-tab" data-filter="playful" role="tab" aria-selected="false" data-i18n="tab_playful">Playful</button>
+          </div>
+        </div>
+
+        <!-- 01 FEATURED SPREAD: WebAluno Redesign -->
+        <article class="project-featured project-card" data-category="design">
+          <div class="featured-visual">
+            <div class="figma-canvas-mock" aria-label="Schematic preview of the WebAluno university platform redesign">
+              <div class="figma-chrome">
+                <span class="chrome-dots"><i></i><i></i><i></i></span>
+                <span class="mono-tiny">FIGMA MAKE // WEBALUNO REDESIGN</span>
+                <span class="mono-tiny badge-live">PROTOTYPE</span>
+              </div>
+              <div class="webaluno-preview">
+                <aside class="wa-sidebar">
+                  <div class="wa-logo">Web<span>Aluno</span></div>
+                  <div class="wa-nav-item wa-active">Dashboard</div>
+                  <div class="wa-nav-item">Disciplinas</div>
+                  <div class="wa-nav-item">Notas &amp; Frequência</div>
+                  <div class="wa-nav-item">Horários</div>
+                  <div class="wa-nav-item">Financeiro</div>
+                </aside>
+                <div class="wa-main">
+                  <div class="wa-topbar">
+                    <strong>Olá, Estudante · 4º Semestre</strong>
+                    <span class="wa-pill">ADS · ULBRA</span>
+                  </div>
+                  <div class="wa-cards">
+                    <div class="wa-card">
+                      <span class="wa-lbl">Próxima aula</span>
+                      <strong>Engenharia de Software</strong>
+                      <small>19:15 · Sala Virtual</small>
+                    </div>
+                    <div class="wa-card wa-card-accent">
+                      <span class="wa-lbl">Frequência geral</span>
+                      <strong>96%</strong>
+                      <small>Sem pendências</small>
+                    </div>
+                  </div>
+                  <div class="wa-checklist">
+                    <div class="wa-row"><span class="wa-dot"></span><span>AP2 — Aplicações Front-End</span><em>Entregue</em></div>
+                    <div class="wa-row"><span class="wa-dot wa-dot-ochre"></span><span>Redesign UX — Portal Acadêmico</span><em>Em andamento</em></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-body">
+            <div class="card-index-row">
+              <span class="proj-num">01</span>
+              <span class="mono-tag tag-crimson">UX/UI REDESIGN · FIGMA MAKE</span>
+            </div>
+            <h3 class="proj-title">WebAluno — University Platform Redesign</h3>
+            <p class="proj-desc" data-i18n="p1_desc">
+              A full UX/UI reimagining of my university's student portal (ULBRA). Traditional academic portals bury grades, schedules, and deadlines inside maze-like legacy menus—so I redesigned the architecture into a clear, student-first dashboard with readable hierarchy, faster navigation, and modern component structure.
+            </p>
+            <ul class="proj-highlights">
+              <li data-i18n="p1_h1">Reorganized scattered academic flows (grades, attendance, timetable) into one scannable hub</li>
+              <li data-i18n="p1_h2">Built interactively in Figma Make to validate layout states and everyday student tasks</li>
+            </ul>
+            <div class="tag-strip">
+              <span>Figma Make</span><span>Information Architecture</span><span>UI Systems</span><span>UX Research</span>
+            </div>
+            <div class="card-links">
+              <a href="https://www.figma.com/make/1yin8t0U3uIBi9WP0Zw7q1/WebAluno-?t=qXY8ycNuTiVtUyic-20&fullscreen=1" target="_blank" rel="noopener noreferrer" class="btn btn-ink btn-sm" data-i18n="p1_cta">Open Figma Prototype ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- GRID OF MAIN SHOWCASE CARDS -->
+        <div class="projects-grid">
+
+          <!-- 02 CommsCard -->
+          <article class="project-card" data-category="design code playful">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="chrome-dots"><i></i><i></i><i></i></span>
+                <span class="browser-url">comms-card-v.vercel.app</span>
+              </div>
+              <div class="browser-viewport">
+                <img src="assets/shot-commscard.png" alt="Live screenshot of CommsCard art commission calculator" loading="lazy" />
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-index-row">
+                <span class="proj-num">02</span>
+                <span class="mono-tag tag-ochre">UI + FULLSTACK · LIVE</span>
+              </div>
+              <h3 class="proj-title">CommsCard — Art Commission Calculator</h3>
+              <p class="proj-desc" data-i18n="p2_desc">
+                Interactive commission storefront &amp; request form I designed and coded for my illustration alias (skyartsies). Clients pick commission tiers, toggle extra characters (auto-calculating +50% pricing), switch PT/EN on the fly, and submit orders straight to email via SMTP. Also built in a Docker Compose version.
+              </p>
+              <div class="tag-strip">
+                <span>HTML/CSS/JS</span><span>Node.js &amp; Express</span><span>Nodemailer</span><span>Docker</span><span>Bilingual UI</span>
+              </div>
+              <div class="card-links">
+                <a href="https://comms-card-v.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-ink btn-sm" data-i18n="btn_live">Live Site ↗</a>
+                <a href="https://github.com/MaxDezan/commsCardV" target="_blank" rel="noopener noreferrer" class="btn btn-paper btn-sm">GitHub (Vercel)</a>
+                <a href="https://github.com/MaxDezan/commsCard" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Docker Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 GameDex (Interactive Neon Slate Phone Preview!) -->
+          <article class="project-card" data-category="design code">
+            <div class="gamedex-stage">
+              <div class="phone-shell" aria-label="Interactive mini preview of GameDex Android app">
+                <div class="phone-notch"></div>
+                <div class="gd-app">
+                  <div class="gd-top">
+                    <span class="gd-brand">Game<span>Dex</span></span>
+                    <span class="gd-badge">Kotlin · M3</span>
+                  </div>
+                  <div class="gd-chips" id="gd-chips">
+                    <button type="button" class="gd-chip is-on" data-genre="all">All</button>
+                    <button type="button" class="gd-chip" data-genre="rpg">RPG</button>
+                    <button type="button" class="gd-chip" data-genre="metro">Metroidvania</button>
+                    <button type="button" class="gd-chip" data-genre="action">Action</button>
+                  </div>
+                  <div class="gd-list" id="gd-list">
+                    <div class="gd-item" data-genre="rpg">
+                      <div class="gd-thumb gd-t1">P5R</div>
+                      <div class="gd-info"><strong>Persona 5 Royal</strong><small>RPG · Atlus · 2020</small></div>
+                      <span class="gd-score">9.7</span>
+                    </div>
+                    <div class="gd-item" data-genre="metro">
+                      <div class="gd-thumb gd-t2">HK</div>
+                      <div class="gd-info"><strong>Hollow Knight</strong><small>Metroidvania · Team Cherry</small></div>
+                      <span class="gd-score">9.5</span>
+                    </div>
+                    <div class="gd-item" data-genre="action">
+                      <div class="gd-thumb gd-t3">HD</div>
+                      <div class="gd-info"><strong>Hades</strong><small>Action · Supergiant</small></div>
+                      <span class="gd-score">9.4</span>
+                    </div>
+                  </div>
+                  <p class="gd-hint mono-tiny">↑ click the genre chips to test the filter</p>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-index-row">
+                <span class="proj-num">03</span>
+                <span class="mono-tag tag-moss">MOBILE UI · ANDROID</span>
+              </div>
+              <h3 class="proj-title">GameDex — Native Android Game Catalog</h3>
+              <p class="proj-desc" data-i18n="p3_desc">
+                Native Android app built with Kotlin and Jetpack Compose, focused squarely on mobile UI craft and type-safe navigation flows. Features a game catalog with cover art loaded via Coil, instant genre filtering (RPG, Metroidvania, Action, Adventure), and immersive detail views styled in a custom "Neon Slate" Material 3 theme.
+              </p>
+              <div class="tag-strip">
+                <span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span><span>Navigation Compose</span><span>Coil</span>
+              </div>
+              <div class="card-links">
+                <a href="https://github.com/MaxDezan/GameDex" target="_blank" rel="noopener noreferrer" class="btn btn-ink btn-sm">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 AP2 CRUD Angular -->
+          <article class="project-card" data-category="code design">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="chrome-dots"><i></i><i></i><i></i></span>
+                <span class="browser-url">ap2-crud-angular-json-server.vercel.app</span>
+              </div>
+              <div class="browser-viewport">
+                <img src="assets/shot-angular-books.png" alt="Live screenshot of Angular Book Manager CRUD app" loading="lazy" />
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-index-row">
+                <span class="proj-num">04</span>
+                <span class="mono-tag tag-outline">FRONTEND CRUD · LIVE</span>
+              </div>
+              <h3 class="proj-title">Gerenciador de Livros — Angular CRUD</h3>
+              <p class="proj-desc" data-i18n="p4_desc">
+                Clean book catalog web application built with Angular Standalone Components, TypeScript, and a simulated JSON Server REST API. Designed with calm form hierarchy, physical/digital format toggles, validation states, and expandable catalog cards for creating, reading, editing, and deleting entries.
+              </p>
+              <div class="tag-strip">
+                <span>Angular</span><span>TypeScript</span><span>Standalone Components</span><span>JSON Server</span><span>REST</span>
+              </div>
+              <div class="card-links">
+                <a href="https://ap2-crud-angular-json-server.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-ink btn-sm" data-i18n="btn_live">Live Site ↗</a>
+                <a href="https://github.com/MaxDezan/ap2-crud-angular-json-server" target="_blank" rel="noopener noreferrer" class="btn btn-paper btn-sm">GitHub Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 LolaAir (Playful Standout!) -->
+          <article class="project-card" data-category="playful code">
+            <div class="lola-stage" aria-label="Animated preview of LolaAir flying cockatiel sticker maker">
+              <div class="cloud cloud-1"></div>
+              <div class="cloud cloud-2"></div>
+              <div class="cloud cloud-3"></div>
+              <div class="lola-flyer">
+                <span class="passenger-pill">your photo here ✦</span>
+                <img src="assets/lola.png" alt="Lola the flying cockatiel" class="lola-main-img" />
+              </div>
+              <span class="lola-spec mono-tiny">RGBA 512×512 · ANIMATED .WEBP</span>
+            </div>
+            <div class="card-body">
+              <div class="card-index-row">
+                <span class="proj-num">05</span>
+                <span class="mono-tag tag-ochre">CREATIVE TOOL · FUN</span>
+              </div>
+              <h3 class="proj-title">LolaAir — Animated Sticker Maker</h3>
+              <p class="proj-desc" data-i18n="p5_desc">
+                A quirky little web app that turns any uploaded photo into a transparent 512×512 animated WhatsApp sticker (.webp) of Lola the cockatiel flying through passing clouds with your photo riding on her back—keeping original image quality untouched with zero white borders.
+              </p>
+              <div class="tag-strip">
+                <span>JavaScript</span><span>Animated WebP</span><span>Canvas / Image Ops</span><span>Playful UX</span>
+              </div>
+              <div class="card-links">
+                <a href="https://github.com/MaxDezan/LolaAir" target="_blank" rel="noopener noreferrer" class="btn btn-ink btn-sm">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- COMPACT SECONDARY INDEX ROW (DietCopilot + PM-py) -->
+        <div class="mini-grid">
+          <article class="mini-card project-card" data-category="design">
+            <div class="card-index-row">
+              <span class="proj-num">06</span>
+              <span class="mono-tag tag-crimson">VOLUNTEER UX/UI · 2026</span>
+            </div>
+            <h3 class="mini-title">DietCopilot — Nutrition App Interface Audit</h3>
+            <p class="proj-desc" data-i18n="p6_desc">
+              Volunteer UX/UI role (June–Dec 2026) testing and evaluating interfaces for a nutrition application—identifying friction points in daily user flows and proposing clearer visual patterns in Figma.
+            </p>
+            <div class="tag-strip">
+              <span>UX Evaluation</span><span>Usability Testing</span><span>Figma</span><span>SaaS / Health</span>
+            </div>
+          </article>
+
+          <article class="mini-card project-card" data-category="code">
+            <div class="card-index-row">
+              <span class="proj-num">07</span>
+              <span class="mono-tag tag-outline">ARCHITECTURE · PYTHON</span>
+            </div>
+            <h3 class="mini-title">PM-py — Marketplace Price Tracker</h3>
+            <p class="proj-desc" data-i18n="p7_desc">
+              Multi-store price tracking &amp; comparison software (Mercado Livre, Amazon, Magalu) built in Python with Hexagonal Architecture (Ports &amp; Adapters), SQLite storage, and a clean comparison dashboard.
+            </p>
+            <div class="tag-strip">
+              <span>Python</span><span>Hexagonal Architecture</span><span>SQLite</span><span>Dashboard UI</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/MaxDezan/PM-py" target="_blank" rel="noopener noreferrer" class="btn btn-paper btn-sm">GitHub Repo ↗</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DIVIDER 02 -->
+    <div class="container">
+      <div class="ink-divider" aria-hidden="true">
+        <span>INDEX 02 — SKETCHBOOK &amp; 2D ILLUSTRATION</span>
+      </div>
+    </div>
+
+    <!-- SKETCHBOOK / ILLUSTRATION WALL -->
+    <section id="sketchbook" class="section-sketchbook">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-heading" data-i18n="art_heading">Selected illustrations</h2>
+            <p class="section-sub" data-i18n="art_sub">Hand-drawn digital pieces from my illustration alias <strong>@skyartsies</strong> — click any print to inspect full size.</p>
+          </div>
+          <div class="sketch-links">
+            <a href="https://sky19comms.carrd.co/" target="_blank" rel="noopener noreferrer" class="btn btn-paper btn-sm" data-i18n="art_carrd">Full Gallery (Carrd) ↗</a>
+            <a href="https://www.instagram.com/skyartsies/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">@skyartsies ↗</a>
+          </div>
+        </div>
+
+        <div class="gallery-wall">
+          <button type="button" class="art-print tilt-l" data-src="assets/art-avatar.jpg" data-caption="Autumn Seal — Digital Ink &amp; Painterly Color">
+            <span class="pin-dot" aria-hidden="true"></span>
+            <img src="assets/art-avatar.jpg" alt="Autumn seal wearing a red scarf next to a pumpkin in a sketchy forest" loading="lazy" />
+            <span class="art-label">01 / Autumn Seal</span>
+          </button>
+
+          <button type="button" class="art-print tilt-r" data-src="assets/art/art2.jpg" data-caption="Graphite Portrait — Digital Pencil Study">
+            <span class="pin-dot" aria-hidden="true"></span>
+            <img src="assets/art/art2.jpg" alt="Monochrome digital pencil character portrait" loading="lazy" />
+            <span class="art-label">02 / Graphite Study</span>
+          </button>
+
+          <button type="button" class="art-print tilt-l2" data-src="assets/art/art4.jpg" data-caption="Crimson Nocturne — Gothic Character Illustration">
+            <span class="pin-dot" aria-hidden="true"></span>
+            <img src="assets/art/art4.jpg" alt="Gothic monochrome and crimson ink character duo illustration" loading="lazy" />
+            <span class="art-label">03 / Crimson Nocturne</span>
+          </button>
+
+          <button type="button" class="art-print tilt-r2" data-src="assets/art/art5.jpg" data-caption="Pink Ribbon — Expressive Manga Illustration">
+            <span class="pin-dot" aria-hidden="true"></span>
+            <img src="assets/art/art5.jpg" alt="Pastel pink manga-style character illustration with flowing ribbons" loading="lazy" />
+            <span class="art-label">04 / Pastel Manga</span>
+          </button>
+
+          <button type="button" class="art-print tilt-l" data-src="assets/art/art6.jpg" data-caption="Cathedral Scythe — Dark Fantasy Character Art">
+            <span class="pin-dot" aria-hidden="true"></span>
+            <img src="assets/art/art6.jpg" alt="Dark fantasy winged character with crimson scythe inside a cathedral" loading="lazy" />
+            <span class="art-label">05 / Cathedral Scythe</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVIDER 03 -->
+    <div class="container">
+      <div class="ink-divider" aria-hidden="true">
+        <span>INDEX 03 — ABOUT &amp; STUDIO TOOLBOX</span>
+      </div>
+    </div>
+
+    <!-- ABOUT & TOOLBOX -->
+    <section id="about" class="section-about">
+      <div class="container about-grid">
+        <div class="notebook-sheet">
+          <h2 class="section-heading" data-i18n="about_heading">A little about me</h2>
+          <p data-i18n="about_p1">
+            I sit comfortably in the overlap between <strong>sketchbook and code editor</strong>. I started out drawing digital illustrations and designing custom physical/photo products for real customers, and fell in love with UX/UI and software architecture along the way.
+          </p>
+          <p data-i18n="about_p2">
+            Right now I'm in my 4th semester of <strong>Systems Analysis and Development at ULBRA</strong> (2025–2028) in Southern Brazil. Because I understand how components, APIs, and game/mobile layouts actually get built, I design Figma files that developers enjoy receiving—and I bring an illustrator's eye for mood, hierarchy, and personality.
+          </p>
+
+          <div class="exp-list">
+            <div class="exp-row">
+              <span class="mono-small exp-date">2026</span>
+              <div>
+                <strong>UX/UI Volunteer — DietCopilot</strong>
+                <p data-i18n="exp_1">Testing and evaluating user interfaces for a nutrition application.</p>
+              </div>
+            </div>
+            <div class="exp-row">
+              <span class="mono-small exp-date">2024</span>
+              <div>
+                <strong data-i18n="exp_2_title">Custom Photo &amp; Product Design — Retail Studio</strong>
+                <p data-i18n="exp_2">Client service, personalized physical product design, photo editing &amp; print preparation.</p>
+              </div>
+            </div>
+            <div class="exp-row">
+              <span class="mono-small exp-date">2025–28</span>
+              <div>
+                <strong data-i18n="exp_3_title">Systems Analysis &amp; Development — ULBRA</strong>
+                <p data-i18n="exp_3">4th semester · Software architecture, front-end/back-end, databases &amp; UX.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="toolbox-sheet">
+          <h3 class="toolbox-title" data-i18n="tools_heading">Studio Inventory</h3>
+
+          <div class="tool-group">
+            <span class="mono-tiny group-lbl" data-i18n="tg_1">DESIGN &amp; ILLUSTRATION</span>
+            <div class="tool-pills">
+              <span>Figma</span><span>Figma Make</span><span>Design Systems</span>
+              <span>Adobe Photoshop</span><span>2D Digital Illustration</span><span>Canva</span>
+              <span>Print &amp; Photo Editing</span>
+            </div>
+          </div>
+
+          <div class="tool-group">
+            <span class="mono-tiny group-lbl" data-i18n="tg_2">CODE &amp; PROTOTYPING</span>
+            <div class="tool-pills">
+              <span>JavaScript / TypeScript</span><span>Angular</span><span>Kotlin &amp; Jetpack Compose</span>
+              <span>Python</span><span>Java</span><span>C# / ASP.NET</span>
+              <span>SQL / NoSQL</span><span>Docker</span><span>AI Agents</span>
+            </div>
+          </div>
+
+          <div class="tool-group">
+            <span class="mono-tiny group-lbl" data-i18n="tg_3">LANGUAGES &amp; TIME ZONE</span>
+            <div class="tool-pills">
+              <span data-i18n="lang_pt">Portuguese (Native)</span>
+              <span data-i18n="lang_en">English (Advanced)</span>
+              <span data-i18n="lang_jp">Japanese (Basic)</span>
+              <span>Brazil · UTC-3</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT / COLOPHON -->
+    <section id="contact" class="section-contact">
+      <div class="container">
+        <div class="postcard">
+          <div class="postcard-left">
+            <span class="mono-tag tag-crimson" data-i18n="contact_tag">SAY HELLO</span>
+            <h2 class="postcard-heading" data-i18n="contact_heading">Looking for a designer or illustrator who speaks code?</h2>
+            <p class="postcard-text" data-i18n="contact_text">
+              I'm open to remote full-time roles, junior/mid opportunities, and freelance contracts across UX/UI, graphic design, 2D illustration, and game UI—anywhere in the world.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:maxdezanr@gmail.com" class="btn btn-ink">maxdezanr@gmail.com ↗</a>
+              <button type="button" class="btn btn-paper copy-email-trigger" data-email="maxdezanr@gmail.com">
+                <span data-i18n="btn_copy_addr">Copy address</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="postcard-right">
+            <div class="stamp-box" aria-hidden="true">
+              <span>AIR MAIL</span>
+              <strong>BR · UTC-3</strong>
+              <small>REMOTE OK</small>
+            </div>
+            <ul class="postcard-links">
+              <li><a href="https://github.com/MaxDezan" target="_blank" rel="noopener noreferrer"><span>GitHub</span><code>github.com/MaxDezan ↗</code></a></li>
+              <li><a href="https://www.figma.com/make/1yin8t0U3uIBi9WP0Zw7q1/WebAluno-?t=qXY8ycNuTiVtUyic-20&fullscreen=1" target="_blank" rel="noopener noreferrer"><span>Figma Make</span><code>WebAluno Redesign ↗</code></a></li>
+              <li><a href="https://comms-card-v.vercel.app" target="_blank" rel="noopener noreferrer"><span>Commissions</span><code>comms-card-v.vercel.app ↗</code></a></li>
+              <li><a href="https://sky19comms.carrd.co/" target="_blank" rel="noopener noreferrer"><span>Art Gallery</span><code>sky19comms.carrd.co ↗</code></a></li>
+              <li><a href="https://www.instagram.com/skyartsies/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><code>@skyartsies ↗</code></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner mono-small">
+      <span>© 2026 Max Dezan Rossi</span>
+      <span data-i18n="footer_colophon">Hand-built HTML/CSS/JS · Hosted on GitHub Pages · Zero cookie-cutter templates</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Illustration Prints -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Illustration viewer">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-cap"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
