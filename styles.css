@@ -218,15 +218,15 @@ img {
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  padding: 3px 9px;
+  padding: 4px 10px;
   border-radius: 3px;
-  border: 1.5px solid var(--ink);
+  border: none;
 }
 
-.tag-crimson { background: var(--crimson-soft); color: var(--crimson); border-color: var(--crimson); }
-.tag-ochre   { background: var(--ochre-soft); color: #8F4710; border-color: var(--ochre); }
-.tag-moss    { background: var(--moss-soft); color: var(--moss); border-color: var(--moss); }
-.tag-outline { background: var(--cotton); color: var(--ink); }
+.tag-crimson { background: var(--crimson-soft); color: var(--crimson); }
+.tag-ochre   { background: var(--ochre-soft); color: #8F4710; }
+.tag-moss    { background: var(--moss-soft); color: var(--moss); }
+.tag-outline { background: var(--paper-alt); color: var(--ink); }
 
 .mono-small {
   font-family: var(--font-mono);
@@ -287,12 +287,12 @@ img {
 .btn-ghost {
   background: transparent;
   color: var(--ink);
-  border-style: dashed;
+  border: none;
 }
 
 .btn-ghost:hover {
   background: var(--paper-alt);
-  border-style: solid;
+  color: var(--crimson);
 }
 
 /* ---------- HERO SPREAD ---------- */
